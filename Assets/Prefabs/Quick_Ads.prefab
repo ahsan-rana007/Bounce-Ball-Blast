@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1064142382812020}
+  m_IsPrefabAsset: 1
+--- !u!1 &1064142382812020
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4280080083314716}
+  - component: {fileID: 114492386389005028}
+  - component: {fileID: 114942702753421246}
+  - component: {fileID: 114291340809055826}
+  - component: {fileID: 114299421666734370}
+  - component: {fileID: 114871146479592690}
+  m_Layer: 0
+  m_Name: Quick_Ads
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4280080083314716
+Transform:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1064142382812020}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114291340809055826
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1064142382812020}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a53f586ed21e8145b8336b978f2e5e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &114299421666734370
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1064142382812020}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 760aa97f7536737468a866bb8a4f480d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &114492386389005028
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1064142382812020}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 018af32ee743f7446b118c3d5f9b8327, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  AdmobAndroidAppId: 
+  AdmobIOSAppId: ca-app-pub-8113206516254307~6824111304
+  AdmobAndroidBannerId: 
+  AdmobIOSBannerId: 
+  AdmobAndroidInterstitialId: 
+  AdmobIOSInterstitialId: ca-app-pub-8113206516254307/6796191147
+  AdmobAndroidRewardedId: 
+  AdmobIOSRewardedId: 
+  AdmobAndroidBannerIdTEST: ca-app-pub-3940256099942544/6300978111
+  AdmobIOSBannerIdTEST: ca-app-pub-3940256099942544/2934735716
+  AdmobAndroidInterstitialIdTEST: ca-app-pub-3940256099942544/1033173712
+  AdmobIOSInterstitialIdTEST: ca-app-pub-3940256099942544/4411468910
+  AdmobAndroidRewardedIdTEST: ca-app-pub-3940256099942544/5224354917
+  AdmobIOSRewardedIdTEST: ca-app-pub-3940256099942544/1712485313
+  admobBannerPosition: 1
+  admobBannerSize: 0
+  ChartboostIOSId: 5bed45c0022cd66564dd1964
+  ChartboostIOSSign: adf054706e3533872ef4ec6a9c4918d1fe1953f5
+  ChartboostAndroidId: 
+  ChartboostAndroidSign: 
+  ChartboostAmazonId: 
+  ChartboostAmazonSign: 
+  unityAndroidId: 
+  unityIOSId: 
+  unityInterstitialVideoId: 
+  unityRewardedVideoId: 
+  chosenBannerServicesList: 00000000
+  chosenInterstitialServicesList: 0100000000000000
+  chosenRewardedServicesList: 00000000
+  debugMode: 0
+  testMode: 0
+  initializeAdsOnLoad: 1
+  bannersIsActive: 0
+  interstitialIsActive: 1
+  rewardedIsActive: 0
+  loadBannerAtRun: 0
+  loadInterstitialAtRun: 0
+  loadRewardedAtRun: 0
+  randomInterstitialList: 1
+  randomRewardedList: 0
+  rewardedVideoIsShown:
+    m_PersistentCalls:
+      m_Calls: []
+    m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine.CoreModule, Version=0.0.0.0,
+      Culture=neutral, PublicKeyToken=null
+  isInitialized: 0
+--- !u!114 &114871146479592690
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1064142382812020}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2bc7cbc89f57974c90635df1d182d37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fontSize: 28
+--- !u!114 &114942702753421246
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1064142382812020}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40ade4a8178a4854ca6c64e20707bdea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

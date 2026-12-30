@@ -1,3 +1,5 @@
+
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Bounce-Ball-Blast/)**
 Ball Blast
 
 Ball Blast is a casual arcade shooter where players move a cannon to destroy waves of bouncing numbered balls before getting crushed.
